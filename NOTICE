@@ -1,0 +1,12 @@
+RSA-with-GMP
+Copyright (C) 2026 WJYwangjingyi (洛谷 uid 828666, https://luogu.com.cn/user/828666)
+
+【使用与免责声明】
+本程序（包括 加密程序.cpp、解密程序.cpp 和 文件生成／清空程序.cpp）仅供学习、研究 RSA 加解密原理或在小型非商用场景使用，不建议用于保护真实敏感数据。
+作者不对使用本程序造成的任何直接或间接损失承担责任。
+
+【第三方库声明】
+本程序静态链接了第三方库 GMP（GNU Multiple Precision Arithmetic Library）。
+GMP 库遵循 GNU Lesser General Public License (LGPL) 许可证。
+根据 LGPL 的要求，您可以自行从 https://gmplib.org 获取 GMP 的源代码并重新链接。
+本程序不改变 GMP 的原始许可证条款。
